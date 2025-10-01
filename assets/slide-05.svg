@@ -1,0 +1,19 @@
+<svg width="1600" height="900" viewBox="0 0 1600 900" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="g5" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b132b"/>
+      <stop offset="100%" stop-color="#1c2541"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#g5)"/>
+  <g font-family="Inter, Segoe UI, Roboto, Arial, sans-serif" fill="#e2e8f0">
+    <text x="80" y="120" font-size="56" font-weight="700">Pillar 1: See Your Data Like Never Before</text>
+    <line x1="80" y1="140" x2="1520" y2="140" stroke="#38bdf8" stroke-width="2" opacity="0.6"/>
+    <g font-size="32">
+      <text x="120" y="220">• 60 FPS with 100k+ data points</text>
+      <text x="120" y="280">• 40+ CUDA kernels for analytics</text>
+      <text x="120" y="340">• True 3D & Augmented Reality</text>
+      <text x="120" y="400">• Holographic Data Sphere (200× scale)</text>
+    </g>
+  </g>
+</svg>

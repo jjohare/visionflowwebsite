@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VisionFlow: A Collaborative Intelligence Universe</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <!-- Scroll Progress Indicator -->
+    <div class="scroll-progress">
+        <div class="scroll-progress-fill"></div>
+    </div>
+
+    <!-- Slide Counter -->
+    <div class="slide-counter">
+        <span class="current-slide">1</span> / 10
+    </div>
+
+    <!-- Scroll Hint -->
+    <div class="scroll-hint">
+        <div class="scroll-hint-icon">⌄</div>
+        <span>Scroll to explore</span>
+    </div>
+
+    <!-- Particle Canvas Background -->
+    <canvas id="particleCanvas"></canvas>
+
+    <!-- Main Presentation Container -->
+    <div class="presentation-scroll-container">
+
+        <!-- Slide 1: Hero Title -->
+        <section class="slide" data-slide="1">
+            <div class="slide-background">
+                <div class="gradient-orb orb-1"></div>
+                <div class="gradient-orb orb-2"></div>
+                <div class="gradient-orb orb-3"></div>
+            </div>
+            <div class="slide-content">
+                <div class="hero-logo">
+                    <div class="logo-ring ring-1"></div>
+                    <div class="logo-ring ring-2"></div>
+                    <div class="logo-ring ring-3"></div>
+                    <div class="logo-center">VF</div>
+                </div>
+                <h1 class="hero-title">
+                    <span class="word">VisionFlow:</span>
+                    <span class="word">A</span>
+                    <span class="word">Collaborative</span>
+                    <span class="word">Intelligence</span>
+                    <span class="word">Universe</span>
+                </h1>
+                <p class="hero-subtitle">Real-time 3D Knowledge Graphs Powered by AI Agent Swarms</p>
+                <div class="hero-metrics">
+                    <div class="metric-card">
+                        <div class="metric-value" data-target="60">0</div>
+                        <div class="metric-label">FPS @ 100k+ Nodes</div>
+                    </div>
+                    <div class="metric-card">
+                        <div class="metric-value" data-target="50">0</div>
+                        <div class="metric-label">Concurrent AI Agents</div>
+                    </div>
+                    <div class="metric-card">
+                        <div class="metric-icon">🥽</div>
+                        <div class="metric-label">Immersive 3D & XR</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 2: Problem Statement -->
+        <section class="slide" data-slide="2">
+            <div class="slide-background">
+                <div class="glitch-overlay"></div>
+            </div>
+            <div class="slide-content">
+                <h2 class="slide-title glitch-text" data-text="Your Knowledge Is Trapped">Your Knowledge Is Trapped</h2>
+                <p class="slide-subtitle">Complex relationships are hidden, and insights are reactive, not proactive</p>
+                <div class="problem-grid">
+                    <div class="problem-card">
+                        <div class="problem-icon">📄</div>
+                        <h3>Fragmented Data</h3>
+                        <p>Data scattered across documents, repos, and chats</p>
+                        <div class="card-glow"></div>
+                    </div>
+                    <div class="problem-card">
+                        <div class="problem-icon">📐</div>
+                        <h3>2D Limitations</h3>
+                        <p>Static tools fail to show complex connections</p>
+                        <div class="card-glow"></div>
+                    </div>
+                    <div class="problem-card">
+                        <div class="problem-icon">🐌</div>
+                        <h3>Slow Collaboration</h3>
+                        <p>Asynchronous work lacks shared context</p>
+                        <div class="card-glow"></div>
+                    </div>
+                    <div class="problem-card">
+                        <div class="problem-icon">🔍</div>
+                        <h3>Manual Discovery</h3>
+                        <p>Finding insights requires time-consuming effort</p>
+                        <div class="card-glow"></div>
+                    </div>
+                </div>
+                <div class="blocked-diagram">
+                    <div class="blocked-node">Documents</div>
+                    <div class="blocked-node">Code Repos</div>
+                    <div class="blocked-node">Databases</div>
+                    <div class="blocked-node">Chats</div>
+                    <div class="blocked-center">❌ Insights?</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 3: Solution -->
+        <section class="slide" data-slide="3">
+            <div class="slide-background">
+                <div class="aurora-bg"></div>
+            </div>
+            <div class="slide-content">
+                <h2 class="slide-title shine-text">VisionFlow: A Living Intelligence Universe</h2>
+                <p class="slide-subtitle">Transform your private data into a dynamic 3D world</p>
+                <div class="solution-pillars">
+                    <div class="pillar-item">
+                        <div class="pillar-check">✓</div>
+                        <span>Continuously researches & analyses your data</span>
+                    </div>
+                    <div class="pillar-item">
+                        <div class="pillar-check">✓</div>
+                        <span>Visualises insights for collaborative teams</span>
+                    </div>
+                    <div class="pillar-item">
+                        <div class="pillar-check">✓</div>
+                        <span>Completely private, self-sovereign and open source</span>
+                    </div>
+                </div>
+                <div class="comparison-table">
+                    <h3>Why VisionFlow?</h3>
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Feature</th>
+                                <th class="vf-col">VisionFlow</th>
+                                <th class="gpt-col">ChatGPT Pulse</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Research Mode</td>
+                                <td class="vf-col"><span class="check">✓</span> Continuous real-time</td>
+                                <td class="gpt-col"><span class="cross">✗</span> Async daily</td>
+                            </tr>
+                            <tr>
+                                <td>Data Source</td>
+                                <td class="vf-col"><span class="check">✓</span> Private corpus</td>
+                                <td class="gpt-col"><span class="cross">✗</span> Past chats only</td>
+                            </tr>
+                            <tr>
+                                <td>Visualization</td>
+                                <td class="vf-col"><span class="check">✓</span> Interactive 3D</td>
+                                <td class="gpt-col"><span class="cross">✗</span> Static summaries</td>
+                            </tr>
+                            <tr>
+                                <td>Collaboration</td>
+                                <td class="vf-col"><span class="check">✓</span> Human-in-loop</td>
+                                <td class="gpt-col"><span class="cross">✗</span> Passive delivery</td>
+                            </tr>
+                            <tr>
+                                <td>Security</td>
+                                <td class="vf-col"><span class="check">✓</span> Self-sovereign</td>
+                                <td class="gpt-col"><span class="cross">✗</span> Third-party</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 4: Three Pillars -->
+        <section class="slide" data-slide="4">
+            <div class="slide-background">
+                <div class="hex-pattern"></div>
+            </div>
+            <div class="slide-content">
+                <h2 class="slide-title">Three Pillars of VisionFlow</h2>
+                <div class="pillars-container">
+                    <div class="pillar-card" data-pillar="1">
+                        <div class="pillar-icon-large">
+                            <div class="icon-3d">🎮</div>
+                        </div>
+                        <h3>GPU-Powered Visualization</h3>
+                        <p>Render and interact with massive knowledge graphs (100k+ nodes) at fluid 60 FPS in 3D and immersive XR</p>
+                        <div class="pillar-tags">
+                            <span class="tag">100k+ nodes</span>
+                            <span class="tag">60 FPS</span>
+                            <span class="tag">40 CUDA kernels</span>
+                            <span class="tag">Quest 3 AR</span>
+                        </div>
+                        <div class="card-border"></div>
+                    </div>
+                    <div class="pillar-card" data-pillar="2">
+                        <div class="pillar-icon-large">
+                            <div class="icon-3d">🧠</div>
+                        </div>
+                        <h3>Continuous AI Intelligence</h3>
+                        <p>Autonomous agent swarms constantly analyse your private data, discovering hidden patterns and surfacing novel insights</p>
+                        <div class="pillar-tags">
+                            <span class="tag">50+ agents</span>
+                            <span class="tag">24/7 analysis</span>
+                            <span class="tag">GraphRAG</span>
+                            <span class="tag">Git-based MR</span>
+                        </div>
+                        <div class="card-border"></div>
+                    </div>
+                    <div class="pillar-card" data-pillar="3">
+                        <div class="pillar-icon-large">
+                            <div class="icon-3d">👥</div>
+                        </div>
+                        <h3>Immersive Collaboration</h3>
+                        <p>Multi-user, voice-first workspace where human experts and AI agents work together in shared virtual space</p>
+                        <div class="pillar-tags">
+                            <span class="tag">Multi-user</span>
+                            <span class="tag">Voice-first</span>
+                            <span class="tag">Spatial audio</span>
+                            <span class="tag">Real-time sync</span>
+                        </div>
+                        <div class="card-border"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 5: Visualization Deep Dive -->
+        <section class="slide" data-slide="5">
+            <div class="slide-background">
+                <div class="grid-bg"></div>
+            </div>
+            <div class="slide-content">
+                <h2 class="slide-title">See Your Data Like Never Before</h2>
+                <p class="slide-subtitle">High-Performance Visualization</p>
+                <div class="features-grid">
+                    <div class="feature-box">
+                        <div class="feature-number">100k+</div>
+                        <h4>Massive Scale</h4>
+                        <p>Fluid 60 FPS interaction with over 100,000 data points</p>
+                        <div class="feature-pulse"></div>
+                    </div>
+                    <div class="feature-box">
+                        <div class="feature-number">100×</div>
+                        <h4>GPU Accelerated</h4>
+                        <p>40+ production CUDA kernels power physics, clustering and analytics</p>
+                        <div class="feature-pulse"></div>
+                    </div>
+                    <div class="feature-box">
+                        <div class="feature-number">🥽</div>
+                        <h4>Immersive Interface</h4>
+                        <p>Explore data in true 3D on desktop or AR with Quest 3</p>
+                        <div class="feature-pulse"></div>
+                    </div>
+                    <div class="feature-box">
+                        <div class="feature-number">200×</div>
+                        <h4>Holographic Data Sphere</h4>
+                        <p>Unique scale visualization for navigating massive datasets</p>
+                        <div class="feature-pulse"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 6: Intelligence Deep Dive -->
+        <section class="slide" data-slide="6">
+            <div class="slide-background">
+                <div class="neural-network"></div>
+            </div>
+            <div class="slide-content">
+                <h2 class="slide-title">Intelligence That Never Sleeps</h2>
+                <p class="slide-subtitle">Autonomous Agent Research System</p>
+                <div class="workflow-diagram">
+                    <div class="workflow-step">
+                        <div class="step-icon">📚</div>
+                        <span>Data Corpus</span>
+                    </div>
+                    <div class="workflow-arrow">→</div>
+                    <div class="workflow-step active">
+                        <div class="step-icon">🤖</div>
+                        <span>Agent Swarm</span>
+                        <div class="swarm-agents">
+                            <div class="mini-agent">R</div>
+                            <div class="mini-agent">A</div>
+                            <div class="mini-agent">C</div>
+                        </div>
+                    </div>
+                    <div class="workflow-arrow">→</div>
+                    <div class="workflow-step">
+                        <div class="step-icon">💡</div>
+                        <span>Discover Insights</span>
+                    </div>
+                    <div class="workflow-arrow">→</div>
+                    <div class="workflow-step">
+                        <div class="step-icon">🔀</div>
+                        <span>Git MR</span>
+                    </div>
+                    <div class="workflow-arrow">→</div>
+                    <div class="workflow-step">
+                        <div class="step-icon">✅</div>
+                        <span>Human Approval</span>
+                    </div>
+                </div>
+                <div class="features-list">
+                    <div class="feature-item">
+                        <span class="feature-badge">50+ agents</span>
+                        <span>Specialized roles (Researcher, Coder, Analyst, Reviewer)</span>
+                    </div>
+                    <div class="feature-item">
+                        <span class="feature-badge">24/7</span>
+                        <span>Continuous analysis on your private data corpus</span>
+                    </div>
+                    <div class="feature-item">
+                        <span class="feature-badge">GraphRAG</span>
+                        <span>Semantic knowledge structures, not just vector search</span>
+                    </div>
+                    <div class="feature-item">
+                        <span class="feature-badge">Git-based</span>
+                        <span>AI discoveries as merge requests for oversight</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 7: Collaboration Deep Dive -->
+        <section class="slide" data-slide="7">
+            <div class="slide-background">
+                <div class="wave-bg"></div>
+            </div>
+            <div class="slide-content">
+                <h2 class="slide-title">Where Humans and AI Collaborate</h2>
+                <p class="slide-subtitle">A Shared Symbiotic Workspace</p>
+                <div class="collab-grid">
+                    <div class="collab-card">
+                        <div class="collab-icon">👥</div>
+                        <h4>Multi-User & Multi-Agent</h4>
+                        <p>Dozens of users and hundreds of agents co-exist in same virtual space</p>
+                    </div>
+                    <div class="collab-card">
+                        <div class="collab-icon">🎤</div>
+                        <h4>Voice-First Interaction</h4>
+                        <p>Converse naturally with AI agents using Speech-to-Text/TTS</p>
+                    </div>
+                    <div class="collab-card">
+                        <div class="collab-icon">👁️</div>
+                        <h4>Independent Views</h4>
+                        <p>Each user maintains their perspective while staying in sync</p>
+                    </div>
+                    <div class="collab-card">
+                        <div class="collab-icon">📍</div>
+                        <h4>Real-time Presence</h4>
+                        <p>See where team members and AI agents focus their attention</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 8: Architecture -->
+        <section class="slide" data-slide="8">
+            <div class="slide-background">
+                <div class="circuit-bg"></div>
+            </div>
+            <div class="slide-content">
+                <h2 class="slide-title">Enterprise-Grade Performance Stack</h2>
+                <div class="perf-table">
+                    <div class="perf-row">
+                        <div class="perf-component">GPU Compute</div>
+                        <div class="perf-tech">40 CUDA kernels</div>
+                        <div class="perf-metric highlight">100× CPU speed-up</div>
+                    </div>
+                    <div class="perf-row">
+                        <div class="perf-component">Network</div>
+                        <div class="perf-tech">34-byte binary protocol</div>
+                        <div class="perf-metric highlight">95% bandwidth reduction</div>
+                    </div>
+                    <div class="perf-row">
+                        <div class="perf-component">Visualization</div>
+                        <div class="perf-tech">React Three Fiber + WebGL</div>
+                        <div class="perf-metric highlight">60 FPS @ 100k+ nodes</div>
+                    </div>
+                    <div class="perf-row">
+                        <div class="perf-component">Backend</div>
+                        <div class="perf-tech">Rust + Actix actors</div>
+                        <div class="perf-metric highlight">1,000+ req/min</div>
+                    </div>
+                    <div class="perf-row">
+                        <div class="perf-component">AI Orchestration</div>
+                        <div class="perf-tech">MCP protocol</div>
+                        <div class="perf-metric highlight">50+ concurrent agents</div>
+                    </div>
+                </div>
+                <div class="arch-diagrams">
+                    <div class="mini-diagram">
+                        <h4>Rust Actor Hierarchy</h4>
+                        <div class="diagram-visual">
+                            <div class="actor-tree">
+                                <div class="actor-node supervisor">Supervisor</div>
+                                <div class="actor-children">
+                                    <div class="actor-node">Graph</div>
+                                    <div class="actor-node">State</div>
+                                    <div class="actor-node">Physics</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="mini-diagram">
+                        <h4>34-Byte Binary Protocol</h4>
+                        <div class="diagram-visual">
+                            <div class="protocol-bytes">
+                                <span class="byte-block">ID:2B</span>
+                                <span class="byte-block">Pos:12B</span>
+                                <span class="byte-block">Vel:12B</span>
+                                <span class="byte-block">SSSP:8B</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 9: Use Cases -->
+        <section class="slide" data-slide="9">
+            <div class="slide-background">
+                <div class="mosaic-bg"></div>
+            </div>
+            <div class="slide-content">
+                <h2 class="slide-title">Transforming Workflows</h2>
+                <p class="slide-subtitle">From code intelligence to scientific discovery</p>
+                <div class="use-cases-grid">
+                    <div class="use-case-card">
+                        <div class="use-case-icon">💻</div>
+                        <h3>Code Intelligence</h3>
+                        <p>Teams and AI agents visualize, understand and refactor complex codebases together</p>
+                        <div class="use-case-shine"></div>
+                    </div>
+                    <div class="use-case-card">
+                        <div class="use-case-icon">🧩</div>
+                        <h3>Enterprise KM</h3>
+                        <p>Create a 'living brain' for your organization, surfacing hidden connections</p>
+                        <div class="use-case-shine"></div>
+                    </div>
+                    <div class="use-case-card">
+                        <div class="use-case-icon">🔬</div>
+                        <h3>R&D</h3>
+                        <p>Accelerate discovery by visualizing relationships in scientific literature</p>
+                        <div class="use-case-shine"></div>
+                    </div>
+                    <div class="use-case-card">
+                        <div class="use-case-icon">⚙️</div>
+                        <h3>DevOps</h3>
+                        <p>Monitor and analyze distributed systems in real-time 3D</p>
+                        <div class="use-case-shine"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 10: Call to Action -->
+        <section class="slide" data-slide="10">
+            <div class="slide-background">
+                <div class="radial-gradient"></div>
+            </div>
+            <div class="slide-content">
+                <h2 class="slide-title cta-title">Begin Your Journey</h2>
+                <p class="cta-headline">Like ChatGPT Pulse for Your Private Knowledge</p>
+                <p class="cta-subtext">Deploy self-sovereign AI agents that continuously analyze your data</p>
+                <div class="terminal-window">
+                    <div class="terminal-header">
+                        <span class="terminal-dot red"></span>
+                        <span class="terminal-dot yellow"></span>
+                        <span class="terminal-dot green"></span>
+                        <span class="terminal-title">terminal</span>
+                    </div>
+                    <div class="terminal-body">
+                        <div class="terminal-line"><span class="prompt">$</span> <span class="command">git clone https://github.com/AR-AI-Knowledge-Graph/VisionFlow</span></div>
+                        <div class="terminal-line"><span class="prompt">$</span> <span class="command">cd VisionFlow</span></div>
+                        <div class="terminal-line"><span class="prompt">$</span> <span class="command">docker-compose up -d</span></div>
+                        <div class="terminal-cursor">_</div>
+                    </div>
+                </div>
+                <div class="cta-buttons">
+                    <a href="https://github.com/AR-AI-Knowledge-Graph" class="cta-btn primary">
+                        <span class="btn-icon">🌟</span>
+                        <span>Explore on GitHub</span>
+                    </a>
+                    <a href="../docs/README.md" class="cta-btn secondary">
+                        <span class="btn-icon">📚</span>
+                        <span>Read the Docs</span>
+                    </a>
+                    <a href="https://discord.gg/ar-ai-kg" class="cta-btn secondary">
+                        <span class="btn-icon">💬</span>
+                        <span>Join Community</span>
+                    </a>
+                </div>
+                <div class="final-tagline">
+                    <div class="tagline-text">Your data. Your agents. Your insights.</div>
+                    <div class="tagline-underline"></div>
+                </div>
+            </div>
+        </section>
+
+    </div>
+
+    <script type="module" src="js/presentation-simple.js"></script>
+</body>
+</html>

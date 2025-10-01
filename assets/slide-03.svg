@@ -1,0 +1,18 @@
+<svg width="1600" height="900" viewBox="0 0 1600 900" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="g3" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1f2937"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#g3)"/>
+  <g font-family="Inter, Segoe UI, Roboto, Arial, sans-serif" fill="#e2e8f0">
+    <text x="80" y="120" font-size="56" font-weight="700">Our Solution: A Living Intelligence Universe</text>
+    <line x1="80" y1="140" x2="1520" y2="140" stroke="#22c55e" stroke-width="2" opacity="0.6"/>
+    <g font-size="32">
+      <text x="120" y="220">• Continuous research over your private data</text>
+      <text x="120" y="280">• Real‑time 3D visualisation for teams</text>
+      <text x="120" y="340">• Self‑sovereign, open source, enterprise‑secure</text>
+    </g>
+  </g>
+</svg>

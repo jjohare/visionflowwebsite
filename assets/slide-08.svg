@@ -1,0 +1,20 @@
+<svg width="1600" height="900" viewBox="0 0 1600 900" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="g8" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1f2937"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#g8)"/>
+  <g font-family="Inter, Segoe UI, Roboto, Arial, sans-serif" fill="#e2e8f0">
+    <text x="80" y="120" font-size="56" font-weight="700">Under the Hood: Performance & Scale</text>
+    <line x1="80" y1="140" x2="1520" y2="140" stroke="#f59e0b" stroke-width="2" opacity="0.6"/>
+    <g font-size="30">
+      <text x="120" y="220">• GPU: 40 CUDA kernels → 100× CPU speed‑up</text>
+      <text x="120" y="270">• Network: 34‑byte binary protocol → 95% less bandwidth</text>
+      <text x="120" y="320">• Visualisation: R3F + WebGL → 60 FPS @ 100k+ nodes</text>
+      <text x="120" y="370">• Backend: Rust + Actix actors → 1,000+ req/min</text>
+      <text x="120" y="420">• Orchestration: MCP protocol → 50+ concurrent agents</text>
+    </g>
+  </g>
+</svg>
